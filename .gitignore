@@ -1,0 +1,16 @@
+# Secrets and local data
+.env
+backend/.env
+*.db
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+
+# macOS
+.DS_Store
